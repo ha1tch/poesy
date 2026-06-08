@@ -1,8 +1,10 @@
 # poesy
 
-A multi-session CLI chat client supporting Ollama, Anthropic, and OpenAI backends.
+A multi-session multi-agent CLI chat client with dynamic context management supporting Ollama, Anthropic, and OpenAI backends.
 
 Conversations are persisted via [xolu](https://github.com/ha1tch/xolu), which means full history survives across sessions — including automatic context compression for long conversations. Sessions are created, resumed, listed, deleted, renamed, and exported entirely from the command line.
+
+**[Poesy](https://github.com/ha1tch/poesy)** is the first concrete attempt to build a [POEM](https://github.com/ha1tch/POEM)-class system — the implementation against which these principles are tested, refined, and grounded. Where POEM asks what such a system must be, Poesy asks what it takes to build one. Any gap between what the architecture describes and what Poesy does today is not a failure. It is the frontier.
 
 ## Requirements
 
